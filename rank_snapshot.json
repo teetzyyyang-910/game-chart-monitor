@@ -1,5 +1,5 @@
 {
-  "date": "2026/12/27",
+  "date": "2026/12/28",
   "appstore": {
     "sg": {
       "top-free": [
@@ -34,13 +34,13 @@
           "rank": 6
         },
         {
-          "app_id": "6848676204",
-          "name": "Live War: AR Laser Tag",
+          "app_id": "1617391485",
+          "name": "Block Blast!",
           "rank": 7
         },
         {
-          "app_id": "329218549",
-          "name": "Chess.com - Play and Learn",
+          "app_id": "6848676204",
+          "name": "Live War: AR Laser Tag",
           "rank": 8
         },
         {
@@ -49,8 +49,8 @@
           "rank": 9
         },
         {
-          "app_id": "1617391485",
-          "name": "Block Blast!",
+          "app_id": "329218549",
+          "name": "Chess.com - Play and Learn",
           "rank": 10
         },
         {
@@ -74,8 +74,8 @@
           "rank": 14
         },
         {
-          "app_id": "1117270703",
-          "name": "eFootball™",
+          "app_id": "543186831",
+          "name": "8 Ball Pool™",
           "rank": 15
         }
       ],
@@ -86,18 +86,18 @@
           "rank": 1
         },
         {
+          "app_id": "6502453075",
+          "name": "Balatro",
+          "rank": 2
+        },
+        {
           "app_id": "525818839",
           "name": "Plague Inc.",
-          "rank": 2
+          "rank": 3
         },
         {
           "app_id": "1406710800",
           "name": "Stardew Valley",
-          "rank": 3
-        },
-        {
-          "app_id": "6817019580",
-          "name": "Door Kickers 2",
           "rank": 4
         },
         {
@@ -106,48 +106,48 @@
           "rank": 5
         },
         {
-          "app_id": "1622869542",
-          "name": "Kingdom Rush 5: Alliance TD",
+          "app_id": "640364616",
+          "name": "Terraria",
           "rank": 6
         },
         {
-          "app_id": "6502453075",
-          "name": "Balatro",
+          "app_id": "1622869542",
+          "name": "Kingdom Rush 5: Alliance TD",
           "rank": 7
-        },
-        {
-          "app_id": "6835441691",
-          "name": "Mini Three Kingdoms: Conquest",
-          "rank": 8
         },
         {
           "app_id": "1477966166",
           "name": "MONOPOLY",
+          "rank": 8
+        },
+        {
+          "app_id": "6786246807",
+          "name": "Fashion Mall Story",
           "rank": 9
         },
         {
-          "app_id": "1491530147",
-          "name": "Slay the Spire",
+          "app_id": "6747814605",
+          "name": "Is This Seat Taken?",
           "rank": 10
         },
         {
-          "app_id": "640364616",
-          "name": "Terraria",
+          "app_id": "1118115766",
+          "name": "Bloons TD 6",
           "rank": 11
-        },
-        {
-          "app_id": "1474716211",
-          "name": "60 Seconds! Reatomized",
-          "rank": 12
         },
         {
           "app_id": "6841177668",
           "name": "Minecraft Dungeons",
+          "rank": 12
+        },
+        {
+          "app_id": "1321340307",
+          "name": "Pool Slide Story",
           "rank": 13
         },
         {
-          "app_id": "623592465",
-          "name": "Heads Up!",
+          "app_id": "6738784151",
+          "name": "A Little to the Left: Stars",
           "rank": 14
         },
         {
@@ -165,28 +165,28 @@
           "rank": 1
         },
         {
+          "app_id": "6831317859",
+          "name": "Tidy Room!",
+          "rank": 2
+        },
+        {
           "app_id": "6829605223",
           "name": "Tidy House: Find Hidden Room",
-          "rank": 2
+          "rank": 3
         },
         {
           "app_id": "6846850233",
           "name": "Badminton 27",
-          "rank": 3
-        },
-        {
-          "app_id": "6831317859",
-          "name": "Tidy Room!",
           "rank": 4
-        },
-        {
-          "app_id": "1617391485",
-          "name": "Block Blast!",
-          "rank": 5
         },
         {
           "app_id": "6761760135",
           "name": "Meowdoku!",
+          "rank": 5
+        },
+        {
+          "app_id": "1617391485",
+          "name": "Block Blast!",
           "rank": 6
         },
         {
@@ -200,38 +200,38 @@
           "rank": 8
         },
         {
-          "app_id": "1645842987",
-          "name": "Rent Please! Landlord Sim",
+          "app_id": "1160056295",
+          "name": "Mobile Legends: Bang Bang",
           "rank": 9
         },
         {
-          "app_id": "1160056295",
-          "name": "Mobile Legends: Bang Bang",
+          "app_id": "1645842987",
+          "name": "Rent Please! Landlord Sim",
           "rank": 10
-        },
-        {
-          "app_id": "1597760047",
-          "name": "OneState RP: Role Play Online",
-          "rank": 11
         },
         {
           "app_id": "6744975195",
           "name": "Sled Surfers",
-          "rank": 12
-        },
-        {
-          "app_id": "1443446174",
-          "name": "Magic Tiles 3™: Piano Game",
-          "rank": 13
+          "rank": 11
         },
         {
           "app_id": "6755455500",
           "name": "Hollywood Merge",
-          "rank": 14
+          "rank": 12
+        },
+        {
+          "app_id": "1597760047",
+          "name": "OneState RP: Role Play Online",
+          "rank": 13
         },
         {
           "app_id": "6752672568",
           "name": "Block Out! - Color Sort Puzzle",
+          "rank": 14
+        },
+        {
+          "app_id": "1443446174",
+          "name": "Magic Tiles 3™: Piano Game",
           "rank": 15
         }
       ],
@@ -252,8 +252,8 @@
           "rank": 3
         },
         {
-          "app_id": "575154654",
-          "name": "Pou",
+          "app_id": "763692274",
+          "name": "Grand Theft Auto: San Andreas",
           "rank": 4
         },
         {
@@ -262,53 +262,53 @@
           "rank": 5
         },
         {
-          "app_id": "763692274",
-          "name": "Grand Theft Auto: San Andreas",
+          "app_id": "625334537",
+          "name": "Geometry Dash",
           "rank": 6
         },
         {
-          "app_id": "1444761746",
-          "name": "RFS - Real Flight Simulator",
+          "app_id": "6835441691",
+          "name": "Mini Three Kingdoms: Conquest",
           "rank": 7
-        },
-        {
-          "app_id": "6837953864",
-          "name": "MYCitySim",
-          "rank": 8
-        },
-        {
-          "app_id": "1406710800",
-          "name": "Stardew Valley",
-          "rank": 9
-        },
-        {
-          "app_id": "625334537",
-          "name": "Geometry Dash",
-          "rank": 10
         },
         {
           "app_id": "891194610",
           "name": "Earn to Die 2",
+          "rank": 8
+        },
+        {
+          "app_id": "6837953864",
+          "name": "MYCitySim",
+          "rank": 9
+        },
+        {
+          "app_id": "575154654",
+          "name": "Pou",
+          "rank": 10
+        },
+        {
+          "app_id": "1444761746",
+          "name": "RFS - Real Flight Simulator",
           "rank": 11
         },
         {
-          "app_id": "6831212598",
-          "name": "ReStory: Chill Repair Shop™",
+          "app_id": "1406710800",
+          "name": "Stardew Valley",
           "rank": 12
         },
         {
-          "app_id": "1461751938",
-          "name": "Purple Place - Classic Games",
+          "app_id": "1262474519",
+          "name": "Monoposto",
           "rank": 13
         },
         {
-          "app_id": "525818839",
-          "name": "Plague Inc.",
+          "app_id": "6473001577",
+          "name": "Aerofly FS Global",
           "rank": 14
         },
         {
-          "app_id": "6504453094",
-          "name": "Black Border 2",
+          "app_id": "6479512734",
+          "name": "NARUTO: Ultimate Ninja STORM",
           "rank": 15
         }
       ]
@@ -321,18 +321,18 @@
           "rank": 1
         },
         {
+          "app_id": "6799903239",
+          "name": "雷霆戰機：集結",
+          "rank": 2
+        },
+        {
           "app_id": "6757350661",
           "name": "鬥陣派出所：警警有條",
-          "rank": 2
+          "rank": 3
         },
         {
           "app_id": "6817135263",
           "name": "StepHaven：計步器小鎮・療癒走路遊戲",
-          "rank": 3
-        },
-        {
-          "app_id": "6849721084",
-          "name": "脆皮捏捏 - 解压小食堂",
           "rank": 4
         },
         {
@@ -341,18 +341,18 @@
           "rank": 5
         },
         {
-          "app_id": "6471904321",
-          "name": "Family Style: Second Serving",
+          "app_id": "6849721084",
+          "name": "脆皮捏捏 - 紓壓小食堂",
           "rank": 6
+        },
+        {
+          "app_id": "6849626148",
+          "name": "Cozy Byte Café: 網咖經營模擬",
+          "rank": 7
         },
         {
           "app_id": "6850826004",
           "name": "Light Wars AR: Paintball",
-          "rank": 7
-        },
-        {
-          "app_id": "6757791740",
-          "name": "砍價大偵探：放大鏡找茬腦筋急轉彎",
           "rank": 8
         },
         {
@@ -361,33 +361,33 @@
           "rank": 9
         },
         {
-          "app_id": "6838203800",
-          "name": "Yarn Sort Craze!",
+          "app_id": "6471904321",
+          "name": "Family Style: Second Serving",
           "rank": 10
         },
         {
-          "app_id": "6797715356",
-          "name": "Base Demolish",
+          "app_id": "6757791740",
+          "name": "砍價大偵探：放大鏡找茬腦筋急轉彎",
           "rank": 11
+        },
+        {
+          "app_id": "6838203800",
+          "name": "Yarn Sort Craze!",
+          "rank": 12
         },
         {
           "app_id": "6741567125",
           "name": "塔塔冒險隊",
-          "rank": 12
+          "rank": 13
         },
         {
-          "app_id": "431946152",
-          "name": "Roblox",
-          "rank": 13
+          "app_id": "6797715356",
+          "name": "Base Demolish",
+          "rank": 14
         },
         {
           "app_id": "6752672568",
           "name": "Block Out! - Color Sort Puzzle",
-          "rank": 14
-        },
-        {
-          "app_id": "6771696060",
-          "name": "封魔道士：鬼鎮摸金",
           "rank": 15
         }
       ],
@@ -423,8 +423,8 @@
           "rank": 6
         },
         {
-          "app_id": "6845569679",
-          "name": "放置修仙：九境飛升",
+          "app_id": "1406710800",
+          "name": "Stardew Valley",
           "rank": 7
         },
         {
@@ -433,38 +433,38 @@
           "rank": 8
         },
         {
-          "app_id": "6840534447",
-          "name": "棒球人生：傳奇之路",
+          "app_id": "6845569679",
+          "name": "放置修仙：九境飛升",
           "rank": 9
-        },
-        {
-          "app_id": "6818700605",
-          "name": "亡者之門：Roguelike RPG",
-          "rank": 10
-        },
-        {
-          "app_id": "1406710800",
-          "name": "Stardew Valley",
-          "rank": 11
-        },
-        {
-          "app_id": "1609910024",
-          "name": "泰拉瑞亞",
-          "rank": 12
-        },
-        {
-          "app_id": "6670749900",
-          "name": "再戰江湖 - 金庸群俠傳MOD復刻",
-          "rank": 13
         },
         {
           "app_id": "6843384911",
           "name": "蒼穹尖塔：暗黑像素放置RPG",
+          "rank": 10
+        },
+        {
+          "app_id": "1403183441",
+          "name": "Ala Mobile",
+          "rank": 11
+        },
+        {
+          "app_id": "6818700605",
+          "name": "亡者之門：Roguelike RPG",
+          "rank": 12
+        },
+        {
+          "app_id": "6840534447",
+          "name": "棒球人生：傳奇之路",
+          "rank": 13
+        },
+        {
+          "app_id": "1609910024",
+          "name": "泰拉瑞亞",
           "rank": 14
         },
         {
-          "app_id": "6819219526",
-          "name": "死靈法師：亡靈軍團 RPG",
+          "app_id": "6749132733",
+          "name": "女王的遊戲-盛世天下",
           "rank": 15
         }
       ]
@@ -477,13 +477,13 @@
           "rank": 1
         },
         {
-          "app_id": "6829605223",
-          "name": "Tidy House - そうじかたづけ収納アイテムルームズ",
+          "app_id": "6808048592",
+          "name": "ひらめき事件簿",
           "rank": 2
         },
         {
-          "app_id": "6808048592",
-          "name": "ひらめき事件簿",
+          "app_id": "6829605223",
+          "name": "Tidy House - そうじかたづけ収納アイテムルームズ",
           "rank": 3
         },
         {
@@ -507,18 +507,18 @@
           "rank": 7
         },
         {
-          "app_id": "6747492600",
-          "name": "麻雀ブラスト (Mahjong Blast)",
-          "rank": 8
-        },
-        {
           "app_id": "6752672568",
           "name": "Block Out! - Color Sort Puzzle",
-          "rank": 9
+          "rank": 8
         },
         {
           "app_id": "1617391485",
           "name": "ブロックブラスト (Block Blast)",
+          "rank": 9
+        },
+        {
+          "app_id": "6747492600",
+          "name": "麻雀ブラスト (Mahjong Blast)",
           "rank": 10
         },
         {
@@ -527,13 +527,13 @@
           "rank": 11
         },
         {
-          "app_id": "6758662578",
-          "name": "ねこ探し 2 (Find The Cat 2)",
+          "app_id": "6767834940",
+          "name": "トップロード",
           "rank": 12
         },
         {
-          "app_id": "6767834940",
-          "name": "トップロード",
+          "app_id": "6838203800",
+          "name": "Yarn Sort Craze!",
           "rank": 13
         },
         {
@@ -549,13 +549,13 @@
       ],
       "top-paid": [
         {
-          "app_id": "6825139556",
-          "name": "[パチスロ]押忍！番長番付",
+          "app_id": "479516143",
+          "name": "Minecraft: クラフト、建築、サバイバル",
           "rank": 1
         },
         {
-          "app_id": "479516143",
-          "name": "Minecraft: クラフト、建築、サバイバル",
+          "app_id": "6825139556",
+          "name": "[パチスロ]押忍！番長番付",
           "rank": 2
         },
         {
@@ -569,8 +569,8 @@
           "rank": 4
         },
         {
-          "app_id": "6819922062",
-          "name": "eフィーバーブルーロック",
+          "app_id": "6837551983",
+          "name": "Build a Robot: ロボット基地防衛",
           "rank": 5
         },
         {
@@ -584,43 +584,43 @@
           "rank": 7
         },
         {
-          "app_id": "6757778100",
-          "name": "トルネコの大冒険 不思議のダンジョン",
+          "app_id": "6819922062",
+          "name": "eフィーバーブルーロック",
           "rank": 8
         },
         {
-          "app_id": "6837551983",
-          "name": "Build a Robot: ロボット基地防衛",
+          "app_id": "6757778100",
+          "name": "トルネコの大冒険 不思議のダンジョン",
           "rank": 9
-        },
-        {
-          "app_id": "949737947",
-          "name": "ドラゴンクエストVI 幻の大地",
-          "rank": 10
         },
         {
           "app_id": "479428095",
           "name": "クロノ・トリガー （アップグレード版）",
+          "rank": 10
+        },
+        {
+          "app_id": "949737947",
+          "name": "ドラゴンクエストVI 幻の大地",
           "rank": 11
-        },
-        {
-          "app_id": "793749059",
-          "name": "ドラゴンクエストIV 導かれし者たち",
-          "rank": 12
-        },
-        {
-          "app_id": "1542957396",
-          "name": "妖怪ウォッチ1 スマホ",
-          "rank": 13
         },
         {
           "app_id": "1491530147",
           "name": "Slay the Spire",
-          "rank": 14
+          "rank": 12
+        },
+        {
+          "app_id": "793749059",
+          "name": "ドラゴンクエストIV 導かれし者たち",
+          "rank": 13
         },
         {
           "app_id": "1372670435",
           "name": "ドラゴンクエストモンスターズ　テリーのワンダーランドSP",
+          "rank": 14
+        },
+        {
+          "app_id": "6771652722",
+          "name": "ONE PIECE 海のごちそうレストラン",
           "rank": 15
         }
       ]
@@ -648,13 +648,13 @@
           "rank": 4
         },
         {
-          "app_id": "6795797684",
-          "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
+          "app_id": "6767834940",
+          "name": "탑 로드",
           "rank": 5
         },
         {
-          "app_id": "6767834940",
-          "name": "탑 로드",
+          "app_id": "6795797684",
+          "name": "햄도쿠: 햄스터 스도쿠 두뇌 퍼즐",
           "rank": 6
         },
         {
@@ -668,23 +668,23 @@
           "rank": 8
         },
         {
-          "app_id": "6808048592",
-          "name": "번뜩이는 사건수첩",
+          "app_id": "6806967283",
+          "name": "다크에덴R",
           "rank": 9
-        },
-        {
-          "app_id": "6753862216",
-          "name": "푸드스타（Foodstars）: 합쳐서 요리하기",
-          "rank": 10
         },
         {
           "app_id": "6752672568",
           "name": "Block Out! - Color Sort Puzzle",
+          "rank": 10
+        },
+        {
+          "app_id": "6753862216",
+          "name": "푸드스타（Foodstars）: 합쳐서 요리하기",
           "rank": 11
         },
         {
-          "app_id": "6806967283",
-          "name": "다크에덴R",
+          "app_id": "6808048592",
+          "name": "번뜩이는 사건수첩",
           "rank": 12
         },
         {
@@ -698,8 +698,8 @@
           "rank": 14
         },
         {
-          "app_id": "6756782953",
-          "name": "LegitLaser: AR 레이저 태그",
+          "app_id": "6499209744",
+          "name": "마법의 정렬 (Magic Sort!)",
           "rank": 15
         }
       ],
@@ -730,28 +730,28 @@
           "rank": 5
         },
         {
-          "app_id": "625334537",
-          "name": "Geometry Dash",
-          "rank": 6
-        },
-        {
           "app_id": "6827752976",
           "name": "아이돌 키우기: 기획사 대표가 되다",
-          "rank": 7
+          "rank": 6
         },
         {
           "app_id": "6840575853",
           "name": "조선 스쿼드: 로그라이크 오토배틀러",
-          "rank": 8
+          "rank": 7
         },
         {
           "app_id": "6502453075",
           "name": "Balatro",
+          "rank": 8
+        },
+        {
+          "app_id": "6835441691",
+          "name": "미니삼국지: 천하통일",
           "rank": 9
         },
         {
-          "app_id": "1361526136",
-          "name": "레이튼 교수와 이상한 마을 HD",
+          "app_id": "1447640916",
+          "name": "서울 2033 : 후원자",
           "rank": 10
         },
         {
@@ -760,18 +760,18 @@
           "rank": 11
         },
         {
-          "app_id": "1642601792",
-          "name": "The Past Within",
+          "app_id": "1361526136",
+          "name": "레이튼 교수와 이상한 마을 HD",
           "rank": 12
         },
         {
-          "app_id": "1447640916",
-          "name": "서울 2033 : 후원자",
+          "app_id": "625334537",
+          "name": "Geometry Dash",
           "rank": 13
         },
         {
-          "app_id": "6835441691",
-          "name": "미니삼국지: 천하통일",
+          "app_id": "1642601792",
+          "name": "The Past Within",
           "rank": 14
         },
         {
@@ -794,38 +794,38 @@
           "rank": 2
         },
         {
-          "app_id": "1366478176",
-          "name": "Meta Horizon",
-          "rank": 3
-        },
-        {
           "app_id": "6812166638",
           "name": "Sort Streak: Color Puzzle",
-          "rank": 4
-        },
-        {
-          "app_id": "329218549",
-          "name": "Chess.com - Play and Learn",
-          "rank": 5
-        },
-        {
-          "app_id": "431946152",
-          "name": "Roblox",
-          "rank": 6
+          "rank": 3
         },
         {
           "app_id": "6499209744",
           "name": "Magic Sort!",
-          "rank": 7
+          "rank": 4
         },
         {
           "app_id": "6829605223",
           "name": "Tidy House: Clean Room Sort",
-          "rank": 8
+          "rank": 5
         },
         {
           "app_id": "6468921495",
           "name": "Vita Mahjong",
+          "rank": 6
+        },
+        {
+          "app_id": "329218549",
+          "name": "Chess.com - Play and Learn",
+          "rank": 7
+        },
+        {
+          "app_id": "431946152",
+          "name": "Roblox",
+          "rank": 8
+        },
+        {
+          "app_id": "6752672568",
+          "name": "Block Out! - Color Sort Puzzle",
           "rank": 9
         },
         {
@@ -834,18 +834,18 @@
           "rank": 10
         },
         {
-          "app_id": "6752672568",
-          "name": "Block Out! - Color Sort Puzzle",
+          "app_id": "6744975195",
+          "name": "Sled Surfers",
           "rank": 11
         },
         {
-          "app_id": "6473058122",
-          "name": "Charades Guess Game · Guessly",
+          "app_id": "638689075",
+          "name": "Township",
           "rank": 12
         },
         {
-          "app_id": "6744975195",
-          "name": "Sled Surfers",
+          "app_id": "1366478176",
+          "name": "Meta Horizon",
           "rank": 13
         },
         {
@@ -854,30 +854,30 @@
           "rank": 14
         },
         {
-          "app_id": "638689075",
-          "name": "Township",
+          "app_id": "6818054527",
+          "name": "Slice Away! - Physics Puzzle",
           "rank": 15
         }
       ],
       "top-paid": [
         {
-          "app_id": "623592465",
-          "name": "Heads Up!",
+          "app_id": "479516143",
+          "name": "Minecraft: Play with Friends!",
           "rank": 1
         },
         {
-          "app_id": "479516143",
-          "name": "Minecraft: Play with Friends!",
+          "app_id": "623592465",
+          "name": "Heads Up!",
           "rank": 2
-        },
-        {
-          "app_id": "625334537",
-          "name": "Geometry Dash",
-          "rank": 3
         },
         {
           "app_id": "6502453075",
           "name": "Balatro",
+          "rank": 3
+        },
+        {
+          "app_id": "625334537",
+          "name": "Geometry Dash",
           "rank": 4
         },
         {
@@ -886,13 +886,13 @@
           "rank": 5
         },
         {
-          "app_id": "525818839",
-          "name": "Plague Inc.",
+          "app_id": "1477966166",
+          "name": "MONOPOLY: The Board Game",
           "rank": 6
         },
         {
-          "app_id": "1477966166",
-          "name": "MONOPOLY: The Board Game",
+          "app_id": "525818839",
+          "name": "Plague Inc.",
           "rank": 7
         },
         {
@@ -906,33 +906,33 @@
           "rank": 9
         },
         {
-          "app_id": "1563932741",
-          "name": "Taboo",
-          "rank": 10
-        },
-        {
           "app_id": "1491530147",
           "name": "Slay the Spire",
-          "rank": 11
+          "rank": 10
         },
         {
           "app_id": "763692274",
           "name": "Grand Theft Auto: San Andreas",
-          "rank": 12
+          "rank": 11
         },
         {
           "app_id": "824305459",
           "name": "Papa's Freezeria To Go!",
-          "rank": 13
-        },
-        {
-          "app_id": "1479608271",
-          "name": "Arcadia - Watch Games",
-          "rank": 14
+          "rank": 12
         },
         {
           "app_id": "640364616",
           "name": "Terraria",
+          "rank": 13
+        },
+        {
+          "app_id": "1563932741",
+          "name": "Taboo",
+          "rank": 14
+        },
+        {
+          "app_id": "6759664029",
+          "name": "Kingdom Rush 6: Genesis TD",
           "rank": 15
         }
       ]
@@ -950,23 +950,23 @@
           "rank": 2
         },
         {
+          "app_id": "6752672568",
+          "name": "Block Out! - Color Sort Puzzle",
+          "rank": 3
+        },
+        {
           "app_id": "431946152",
           "name": "Roblox",
-          "rank": 3
+          "rank": 4
         },
         {
           "app_id": "6473058122",
           "name": "Quem sou eu Charadas · Guessly",
-          "rank": 4
+          "rank": 5
         },
         {
           "app_id": "6816267506",
           "name": "Projeto Grau 2",
-          "rank": 5
-        },
-        {
-          "app_id": "6752672568",
-          "name": "Block Out! - Color Sort Puzzle",
           "rank": 6
         },
         {
@@ -980,8 +980,8 @@
           "rank": 8
         },
         {
-          "app_id": "1443446174",
-          "name": "Magic Tiles 3™: Jogo de Piano",
+          "app_id": "543186831",
+          "name": "8 Ball Pool™",
           "rank": 9
         },
         {
@@ -990,8 +990,8 @@
           "rank": 10
         },
         {
-          "app_id": "543186831",
-          "name": "8 Ball Pool™",
+          "app_id": "1443446174",
+          "name": "Magic Tiles 3™: Jogo de Piano",
           "rank": 11
         },
         {
@@ -1005,13 +1005,13 @@
           "rank": 13
         },
         {
-          "app_id": "512939461",
-          "name": "Subway Surfers",
+          "app_id": "6744975195",
+          "name": "Sled Surfers – Corrida na Neve",
           "rank": 14
         },
         {
-          "app_id": "6744975195",
-          "name": "Sled Surfers – Corrida na Neve",
+          "app_id": "6753862216",
+          "name": "Foodstars: Combine e Cozinhar",
           "rank": 15
         }
       ],
@@ -1047,48 +1047,48 @@
           "rank": 6
         },
         {
-          "app_id": "6502453075",
-          "name": "Balatro",
+          "app_id": "525818839",
+          "name": "Plague Inc.",
           "rank": 7
         },
         {
-          "app_id": "525818839",
-          "name": "Plague Inc.",
+          "app_id": "6502453075",
+          "name": "Balatro",
           "rank": 8
-        },
-        {
-          "app_id": "640364616",
-          "name": "Terraria",
-          "rank": 9
         },
         {
           "app_id": "1444761746",
           "name": "RFS - Real Flight Simulator",
-          "rank": 10
-        },
-        {
-          "app_id": "1574175808",
-          "name": "Specimen Zero - Horror",
-          "rank": 11
-        },
-        {
-          "app_id": "6843719347",
-          "name": "Carimbo: Posto de Fronteira",
-          "rank": 12
+          "rank": 9
         },
         {
           "app_id": "6748056918",
           "name": "Farming Simulator 26 Mobile",
-          "rank": 13
+          "rank": 10
         },
         {
-          "app_id": "6843454779",
-          "name": "Batalha de Sangue",
-          "rank": 14
+          "app_id": "6843719347",
+          "name": "Carimbo: Posto de Fronteira",
+          "rank": 11
+        },
+        {
+          "app_id": "640364616",
+          "name": "Terraria",
+          "rank": 12
         },
         {
           "app_id": "6828162436",
           "name": "Carreta Da Alegria Online",
+          "rank": 13
+        },
+        {
+          "app_id": "1574175808",
+          "name": "Specimen Zero - Horror",
+          "rank": 14
+        },
+        {
+          "app_id": "1474716211",
+          "name": "60 Seconds! Reatomized",
           "rank": 15
         }
       ]
@@ -1106,58 +1106,58 @@
           "rank": 2
         },
         {
-          "app_id": "1541321303",
-          "name": "Outsmarted - Companion App",
+          "app_id": "6829605223",
+          "name": "Tidy House: Find Hidden Room",
           "rank": 3
         },
         {
-          "app_id": "1621483628",
-          "name": "HITSTER",
+          "app_id": "1541321303",
+          "name": "Outsmarted - Companion App",
           "rank": 4
-        },
-        {
-          "app_id": "1366478176",
-          "name": "Meta Horizon",
-          "rank": 5
-        },
-        {
-          "app_id": "6473058122",
-          "name": "Charades: Guess Word · Guessly",
-          "rank": 6
-        },
-        {
-          "app_id": "6745120053",
-          "name": "Find the Imposter",
-          "rank": 7
-        },
-        {
-          "app_id": "329218549",
-          "name": "Chess.com - Play and Learn",
-          "rank": 8
-        },
-        {
-          "app_id": "6829605223",
-          "name": "Tidy House: Find Hidden Room",
-          "rank": 9
-        },
-        {
-          "app_id": "6797715356",
-          "name": "Base Demolish",
-          "rank": 10
-        },
-        {
-          "app_id": "6468921495",
-          "name": "Vita Mahjong",
-          "rank": 11
         },
         {
           "app_id": "6752672568",
           "name": "Block Out! - Color Sort Puzzle",
+          "rank": 5
+        },
+        {
+          "app_id": "329218549",
+          "name": "Chess.com - Play and Learn",
+          "rank": 6
+        },
+        {
+          "app_id": "6797715356",
+          "name": "Base Demolish",
+          "rank": 7
+        },
+        {
+          "app_id": "6468921495",
+          "name": "Vita Mahjong",
+          "rank": 8
+        },
+        {
+          "app_id": "6499209744",
+          "name": "Magic Sort!",
+          "rank": 9
+        },
+        {
+          "app_id": "1621483628",
+          "name": "HITSTER",
+          "rank": 10
+        },
+        {
+          "app_id": "6744975195",
+          "name": "Sled Surfers",
+          "rank": 11
+        },
+        {
+          "app_id": "6473058122",
+          "name": "Charades: Guess Word · Guessly",
           "rank": 12
         },
         {
-          "app_id": "6748294939",
-          "name": "Big Potato",
+          "app_id": "6745120053",
+          "name": "Find the Imposter",
           "rank": 13
         },
         {
@@ -1166,8 +1166,8 @@
           "rank": 14
         },
         {
-          "app_id": "6744975195",
-          "name": "Sled Surfers",
+          "app_id": "1366478176",
+          "name": "Meta Horizon",
           "rank": 15
         }
       ],
@@ -1188,18 +1188,18 @@
           "rank": 3
         },
         {
+          "app_id": "525818839",
+          "name": "Plague Inc.",
+          "rank": 4
+        },
+        {
           "app_id": "625334537",
           "name": "Geometry Dash",
-          "rank": 4
+          "rank": 5
         },
         {
           "app_id": "6502453075",
           "name": "Balatro",
-          "rank": 5
-        },
-        {
-          "app_id": "525818839",
-          "name": "Plague Inc.",
           "rank": 6
         },
         {
@@ -1208,18 +1208,18 @@
           "rank": 7
         },
         {
-          "app_id": "1406710800",
-          "name": "Stardew Valley",
+          "app_id": "6758328352",
+          "name": "Scritchy Scratchy",
           "rank": 8
         },
         {
-          "app_id": "6761129391",
-          "name": "No. 10: Full Confidence",
+          "app_id": "6824509700",
+          "name": "Darts Player Simulator Mobile",
           "rank": 9
         },
         {
-          "app_id": "6758328352",
-          "name": "Scritchy Scratchy",
+          "app_id": "1406710800",
+          "name": "Stardew Valley",
           "rank": 10
         },
         {
@@ -1228,23 +1228,23 @@
           "rank": 11
         },
         {
+          "app_id": "6761129391",
+          "name": "No. 10: Full Confidence",
+          "rank": 12
+        },
+        {
+          "app_id": "6834430150",
+          "name": "Winterstead",
+          "rank": 13
+        },
+        {
           "app_id": "891194610",
           "name": "Earn to Die 2",
-          "rank": 12
+          "rank": 14
         },
         {
           "app_id": "575154654",
           "name": "Pou",
-          "rank": 13
-        },
-        {
-          "app_id": "640364616",
-          "name": "Terraria",
-          "rank": 14
-        },
-        {
-          "app_id": "6824509700",
-          "name": "Darts Player Simulator Mobile",
           "rank": 15
         }
       ]
@@ -1252,53 +1252,53 @@
     "hk": {
       "top-free": [
         {
+          "app_id": "6499306806",
+          "name": "貨櫃分類整理：3D益智消除遊戲",
+          "rank": 1
+        },
+        {
           "app_id": "6753862216",
           "name": "美食之星:合併與烹飪",
-          "rank": 1
+          "rank": 2
         },
         {
           "app_id": "1521236603",
           "name": "Travel Town - Merge Adventure",
-          "rank": 2
-        },
-        {
-          "app_id": "1623318294",
-          "name": "緋聞港口：合併&故事",
           "rank": 3
-        },
-        {
-          "app_id": "6468921495",
-          "name": "Vita 麻將",
-          "rank": 4
-        },
-        {
-          "app_id": "6471045672",
-          "name": "食光旅行",
-          "rank": 5
         },
         {
           "app_id": "1117841866",
           "name": "Empires & Puzzles: Match-3 RPG",
-          "rank": 6
+          "rank": 4
         },
         {
           "app_id": "6443755785",
           "name": "漫遊小鎮®：合併&故事",
+          "rank": 5
+        },
+        {
+          "app_id": "6471045672",
+          "name": "食光旅行",
+          "rank": 6
+        },
+        {
+          "app_id": "6468921495",
+          "name": "Vita 麻將",
           "rank": 7
-        },
-        {
-          "app_id": "6757154335",
-          "name": "Cube Land Puzzle Game",
-          "rank": 8
-        },
-        {
-          "app_id": "6499306806",
-          "name": "貨櫃分類整理：3D益智消除遊戲",
-          "rank": 9
         },
         {
           "app_id": "6829605223",
           "name": "Tidy House - 尋物收納整理清潔遊戲",
+          "rank": 8
+        },
+        {
+          "app_id": "1623318294",
+          "name": "緋聞港口：合併&故事",
+          "rank": 9
+        },
+        {
+          "app_id": "6503113088",
+          "name": "新武俠大明星",
           "rank": 10
         },
         {
@@ -1307,23 +1307,23 @@
           "rank": 11
         },
         {
-          "app_id": "6752377341",
-          "name": "半夜別修仙 - 少年歌行聯動",
+          "app_id": "6757154335",
+          "name": "Cube Land Puzzle Game",
           "rank": 12
-        },
-        {
-          "app_id": "1552206075",
-          "name": "黎明再現-沙丘3聯動",
-          "rank": 13
         },
         {
           "app_id": "6444007216",
           "name": "三國志・戰棋版",
-          "rank": 14
+          "rank": 13
         },
         {
           "app_id": "6448392144",
           "name": "蛋糕分類 - 顏色分類與合併解謎遊戲",
+          "rank": 14
+        },
+        {
+          "app_id": "1552206075",
+          "name": "黎明再現-沙丘3聯動",
           "rank": 15
         }
       ],
@@ -1354,53 +1354,53 @@
           "rank": 5
         },
         {
+          "app_id": "6771652722",
+          "name": "ONE PIECE 海洋盛宴",
+          "rank": 6
+        },
+        {
+          "app_id": "6845569679",
+          "name": "放置修仙：九境飛升",
+          "rank": 7
+        },
+        {
           "app_id": "625334537",
           "name": "Geometry Dash",
-          "rank": 6
+          "rank": 8
         },
         {
           "app_id": "6842945190",
           "name": "修仙入魔記",
-          "rank": 7
-        },
-        {
-          "app_id": "1668755109",
-          "name": "Brotato:Premium",
-          "rank": 8
+          "rank": 9
         },
         {
           "app_id": "1484622401",
           "name": "Religion inc. God Simulator",
-          "rank": 9
-        },
-        {
-          "app_id": "1239299402",
-          "name": "Street Fighter IV CE",
           "rank": 10
         },
         {
-          "app_id": "6748751735",
-          "name": "Servant of the Lake",
+          "app_id": "6817019580",
+          "name": "Door Kickers 2",
           "rank": 11
-        },
-        {
-          "app_id": "1012298403",
-          "name": "Don't Starve: Pocket Edition",
-          "rank": 12
-        },
-        {
-          "app_id": "1444761746",
-          "name": "RFS - Real Flight Simulator",
-          "rank": 13
         },
         {
           "app_id": "6670749900",
           "name": "再戰江湖 - 金庸群俠傳MOD復刻",
+          "rank": 12
+        },
+        {
+          "app_id": "6819219526",
+          "name": "死靈法師：亡靈軍團 RPG",
+          "rank": 13
+        },
+        {
+          "app_id": "1444761746",
+          "name": "RFS - Real Flight Simulator",
           "rank": 14
         },
         {
-          "app_id": "6844616500",
-          "name": "回到民國做老蔣",
+          "app_id": "1642139491",
+          "name": "東京電車",
           "rank": 15
         }
       ]
@@ -1418,68 +1418,68 @@
           "rank": 2
         },
         {
-          "app_id": "993090598",
-          "name": "Ludo King",
+          "app_id": "6850826004",
+          "name": "Light Wars AR: Paintball",
           "rank": 3
         },
         {
-          "app_id": "6840803471",
-          "name": "Pipa Combate 4: Kite Flying",
+          "app_id": "993090598",
+          "name": "Ludo King",
           "rank": 4
-        },
-        {
-          "app_id": "6744975195",
-          "name": "Sled Surfers",
-          "rank": 5
-        },
-        {
-          "app_id": "6850826004",
-          "name": "Light Wars AR: Paintball",
-          "rank": 6
-        },
-        {
-          "app_id": "431946152",
-          "name": "Roblox",
-          "rank": 7
-        },
-        {
-          "app_id": "6831317859",
-          "name": "Tidy Room!",
-          "rank": 8
-        },
-        {
-          "app_id": "1526436837",
-          "name": "BATTLEGROUNDS MOBILE INDIA",
-          "rank": 9
-        },
-        {
-          "app_id": "6762590312",
-          "name": "BGMI Air",
-          "rank": 10
-        },
-        {
-          "app_id": "6752672568",
-          "name": "Block Out! - Color Sort Puzzle",
-          "rank": 11
         },
         {
           "app_id": "6499209744",
           "name": "Magic Sort!",
-          "rank": 12
+          "rank": 5
+        },
+        {
+          "app_id": "6840803471",
+          "name": "Pipa Combate 4: Kite Flying",
+          "rank": 6
+        },
+        {
+          "app_id": "6831317859",
+          "name": "Tidy Room!",
+          "rank": 7
+        },
+        {
+          "app_id": "6744975195",
+          "name": "Sled Surfers",
+          "rank": 8
+        },
+        {
+          "app_id": "431946152",
+          "name": "Roblox",
+          "rank": 9
+        },
+        {
+          "app_id": "1526436837",
+          "name": "BATTLEGROUNDS MOBILE INDIA",
+          "rank": 10
+        },
+        {
+          "app_id": "6762590312",
+          "name": "BGMI Air",
+          "rank": 11
         },
         {
           "app_id": "1562817072",
           "name": "Mob Control",
-          "rank": 13
+          "rank": 12
         },
         {
           "app_id": "512939461",
           "name": "Subway Surfers",
-          "rank": 14
+          "rank": 13
         },
         {
           "app_id": "6747033069",
           "name": "Shoot & Hide",
+          "rank": 14
+        },
+        {
+          "app_id": "6752672568",
+          "name": "Block Out! - Color Sort Puzzle",
           "rank": 15
         }
       ],
@@ -1495,13 +1495,13 @@
           "rank": 2
         },
         {
-          "app_id": "6841177668",
-          "name": "Minecraft Dungeons",
+          "app_id": "6736820083",
+          "name": "Game Clock Pro",
           "rank": 3
         },
         {
-          "app_id": "6736820083",
-          "name": "Game Clock Pro",
+          "app_id": "6841177668",
+          "name": "Minecraft Dungeons",
           "rank": 4
         },
         {
@@ -1515,18 +1515,18 @@
           "rank": 6
         },
         {
-          "app_id": "6753995293",
-          "name": "Brink: Psychological Warfare",
-          "rank": 7
-        },
-        {
           "app_id": "891194610",
           "name": "Earn to Die 2",
-          "rank": 8
+          "rank": 7
         },
         {
           "app_id": "1444761746",
           "name": "RFS - Real Flight Simulator",
+          "rank": 8
+        },
+        {
+          "app_id": "6753995293",
+          "name": "Brink: Psychological Warfare",
           "rank": 9
         },
         {
@@ -1540,23 +1540,23 @@
           "rank": 11
         },
         {
+          "app_id": "763692274",
+          "name": "Grand Theft Auto: San Andreas",
+          "rank": 12
+        },
+        {
           "app_id": "1558776231",
           "name": "Mika's Treasure 2 Collection",
-          "rank": 12
+          "rank": 13
+        },
+        {
+          "app_id": "1563932741",
+          "name": "Taboo",
+          "rank": 14
         },
         {
           "app_id": "578448682",
           "name": "Grand Theft Auto: Vice City",
-          "rank": 13
-        },
-        {
-          "app_id": "763692274",
-          "name": "Grand Theft Auto: San Andreas",
-          "rank": 14
-        },
-        {
-          "app_id": "623592465",
-          "name": "Heads Up!",
           "rank": 15
         }
       ]
@@ -1581,13 +1581,13 @@
           "rank": 3
         },
         {
-          "app_id": "com.oakever.meowdoku",
-          "name": "Meowdoku: Brain Puzzle Games",
+          "app_id": "com.CircleGames.TidyRoom",
+          "name": "Tidy Room!",
           "rank": 4
         },
         {
-          "app_id": "com.CircleGames.TidyRoom",
-          "name": "Tidy Room!",
+          "app_id": "com.oakever.meowdoku",
+          "name": "Meowdoku: Brain Puzzle Games",
           "rank": 5
         },
         {
@@ -1601,43 +1601,43 @@
           "rank": 7
         },
         {
-          "app_id": "com.chess",
-          "name": "Chess - Play and Learn Online",
+          "app_id": "com.agavegames.findthecat2",
+          "name": "Find The Cat 2 - Spot It!",
           "rank": 8
-        },
-        {
-          "app_id": "com.pg.slice",
-          "name": "Slice Away! - Physics Puzzle",
-          "rank": 9
         },
         {
           "app_id": "com.block.juggle",
           "name": "Block Blast!",
+          "rank": 9
+        },
+        {
+          "app_id": "com.chess",
+          "name": "Chess - Play and Learn Online",
           "rank": 10
+        },
+        {
+          "app_id": "puzzle.grill.party",
+          "name": "Tap Grill!",
+          "rank": 11
         },
         {
           "app_id": "com.blockblast.lite",
           "name": "Block Blast Lite",
-          "rank": 11
+          "rank": 12
         },
         {
-          "app_id": "com.lasertag.lightwars",
-          "name": "Light Wars AR: Laser Tag Party",
-          "rank": 12
+          "app_id": "com.pg.slice",
+          "name": "Slice Away! - Physics Puzzle",
+          "rank": 13
         },
         {
           "app_id": "com.mrtgd2sea.google",
           "name": "Duck Survival: Zombie Battle",
-          "rank": 13
-        },
-        {
-          "app_id": "com.agavegames.findthecat2",
-          "name": "Find The Cat 2 - Spot It!",
           "rank": 14
         },
         {
-          "app_id": "com.sniper.shoot.hide.game",
-          "name": "Shoot & Hide",
+          "app_id": "com.grandgames.magicsort",
+          "name": "Magic Sort!",
           "rank": 15
         }
       ],
@@ -1663,18 +1663,18 @@
           "rank": 4
         },
         {
-          "app_id": "com.king.candycrushsaga",
-          "name": "Candy Crush Saga",
-          "rank": 5
-        },
-        {
           "app_id": "com.mergegames.gossipharbor",
           "name": "Gossip Harbor®: Merge & Story",
-          "rank": 6
+          "rank": 5
         },
         {
           "app_id": "com.garena.game.mho",
           "name": "Monster Hunter Outlanders",
+          "rank": 6
+        },
+        {
+          "app_id": "com.king.candycrushsaga",
+          "name": "Candy Crush Saga",
           "rank": 7
         },
         {
@@ -1688,13 +1688,13 @@
           "rank": 9
         },
         {
-          "app_id": "com.moonactive.coinmaster",
-          "name": "Coin Master",
+          "app_id": "com.mobile.legends",
+          "name": "Mobile Legends: Bang Bang",
           "rank": 10
         },
         {
-          "app_id": "com.mobile.legends",
-          "name": "Mobile Legends: Bang Bang",
+          "app_id": "com.moonactive.coinmaster",
+          "name": "Coin Master",
           "rank": 11
         },
         {
@@ -1732,68 +1732,68 @@
           "rank": 2
         },
         {
-          "app_id": "com.mobile.legends",
-          "name": "Mobile Legends: Bang Bang",
+          "app_id": "com.CircleGames.TidyRoom",
+          "name": "Tidy Room!",
           "rank": 3
         },
         {
-          "app_id": "find.tidy.house.sort.puzzle.game",
-          "name": "Tidy House: Room Sort Puzzle",
+          "app_id": "com.mobile.legends",
+          "name": "Mobile Legends: Bang Bang",
           "rank": 4
-        },
-        {
-          "app_id": "com.Chillgaming.oneState",
-          "name": "OneState RP - Role Play Life",
-          "rank": 5
         },
         {
           "app_id": "io.voodoo.paper2",
           "name": "Paper.io 2",
+          "rank": 5
+        },
+        {
+          "app_id": "com.Chillgaming.oneState",
+          "name": "OneState RP - Role Play Life",
           "rank": 6
         },
         {
-          "app_id": "com.CircleGames.TidyRoom",
-          "name": "Tidy Room!",
+          "app_id": "find.tidy.house.sort.puzzle.game",
+          "name": "Tidy House: Room Sort Puzzle",
           "rank": 7
-        },
-        {
-          "app_id": "com.projecthibiya.badminton",
-          "name": "Badminton 27",
-          "rank": 8
         },
         {
           "app_id": "com.block.juggle",
           "name": "Block Blast!",
-          "rank": 9
-        },
-        {
-          "app_id": "com.dts.freefireth",
-          "name": "Free Fire: Winterlands",
-          "rank": 10
+          "rank": 8
         },
         {
           "app_id": "com.arrruswincas.arwcgame",
           "name": "Arrow Rush: Win Cash",
+          "rank": 9
+        },
+        {
+          "app_id": "com.projecthibiya.badminton",
+          "name": "Badminton 27",
+          "rank": 10
+        },
+        {
+          "app_id": "com.dts.freefireth",
+          "name": "Free Fire: Winterlands",
           "rank": 11
-        },
-        {
-          "app_id": "com.chess",
-          "name": "Chess - Play and Learn Online",
-          "rank": 12
-        },
-        {
-          "app_id": "com.youmusic.magictiles",
-          "name": "Magic Tiles 3™ - Piano Game",
-          "rank": 13
         },
         {
           "app_id": "com.oakever.sortparade",
           "name": "Sort Streak: Color Puzzle",
-          "rank": 14
+          "rank": 12
         },
         {
           "app_id": "com.piano.cat.rhythm.tiles.music.games",
           "name": "Piano Cat: Music Games",
+          "rank": 13
+        },
+        {
+          "app_id": "com.youmusic.magictiles",
+          "name": "Magic Tiles 3™ - Piano Game",
+          "rank": 14
+        },
+        {
+          "app_id": "com.levelinfinite.sgameGlobal",
+          "name": "Honor of Kings",
           "rank": 15
         }
       ],
@@ -1829,13 +1829,13 @@
           "rank": 6
         },
         {
-          "app_id": "com.king.candycrushsaga",
-          "name": "Candy Crush Saga",
+          "app_id": "com.run.tower.defense",
+          "name": "Kingshot",
           "rank": 7
         },
         {
-          "app_id": "com.run.tower.defense",
-          "name": "Kingshot",
+          "app_id": "com.king.candycrushsaga",
+          "name": "Candy Crush Saga",
           "rank": 8
         },
         {
@@ -1844,23 +1844,23 @@
           "rank": 9
         },
         {
-          "app_id": "com.ggv.roworldsea.aos",
-          "name": "Ragnarok: The New World",
-          "rank": 10
-        },
-        {
           "app_id": "com.levelinfinite.sgameGlobal",
           "name": "Honor of Kings",
-          "rank": 11
-        },
-        {
-          "app_id": "com.dts.freefiremax",
-          "name": "Free Fire MAX",
-          "rank": 12
+          "rank": 10
         },
         {
           "app_id": "com.gof.global",
           "name": "Whiteout Survival",
+          "rank": 11
+        },
+        {
+          "app_id": "com.ggv.roworldsea.aos",
+          "name": "Ragnarok: The New World",
+          "rank": 12
+        },
+        {
+          "app_id": "com.dts.freefiremax",
+          "name": "Free Fire MAX",
           "rank": 13
         },
         {
@@ -1869,8 +1869,8 @@
           "rank": 14
         },
         {
-          "app_id": "com.playrix.gardenscapes",
-          "name": "Gardenscapes",
+          "app_id": "com.ea.gp.fifamobile",
+          "name": "EA SPORTS FC Soccer Mobile 27",
           "rank": 15
         }
       ]
@@ -1903,48 +1903,48 @@
           "rank": 5
         },
         {
-          "app_id": "com.lasertag.lightwars",
-          "name": "Light Wars AR: Laser Tag Party",
+          "app_id": "com.agavegames.findthecat2",
+          "name": "Find The Cat 2 - Spot It!",
           "rank": 6
-        },
-        {
-          "app_id": "com.cwjoy.lootbattle",
-          "name": "打寶大作戰",
-          "rank": 7
         },
         {
           "app_id": "com.gamespark.topking.gp",
           "name": "最强领主",
-          "rank": 8
+          "rank": 7
         },
         {
-          "app_id": "com.agavegames.findthecat2",
-          "name": "Find The Cat 2 - Spot It!",
-          "rank": 9
+          "app_id": "com.cwjoy.lootbattle",
+          "name": "打寶大作戰",
+          "rank": 8
         },
         {
           "app_id": "puzzle.yarn.sort.craze",
           "name": "Yarn Sort Craze!",
-          "rank": 10
+          "rank": 9
         },
         {
           "app_id": "com.hwyk.tricky2",
           "name": "Tricky Puzzle 2: Brain Test",
-          "rank": 11
+          "rank": 10
         },
         {
           "app_id": "com.blockblast.lite",
           "name": "Block Blast Lite",
-          "rank": 12
-        },
-        {
-          "app_id": "com.cscmobi.livestream.idle.clicker",
-          "name": "Viral Streamer: Idle Clicker",
-          "rank": 13
+          "rank": 11
         },
         {
           "app_id": "com.CircleGames.TidyRoom",
           "name": "Tidy Room!",
+          "rank": 12
+        },
+        {
+          "app_id": "com.lasertag.lightwars",
+          "name": "Light Wars AR: Laser Tag Party",
+          "rank": 13
+        },
+        {
+          "app_id": "com.cscmobi.livestream.idle.clicker",
+          "name": "Viral Streamer: Idle Clicker",
           "rank": 14
         },
         {
@@ -1995,38 +1995,38 @@
           "rank": 8
         },
         {
-          "app_id": "com.HoYoverse.hkrpgoversea",
-          "name": "崩坏：星穹铁道",
-          "rank": 9
-        },
-        {
           "app_id": "com.king.candycrushsaga",
           "name": "糖果传奇",
-          "rank": 10
-        },
-        {
-          "app_id": "com.jumbo.yirufa",
-          "name": "包你發－王識賢推薦休閒娛樂城－老虎機、捕魚機、麻將、刮刮樂",
-          "rank": 11
+          "rank": 9
         },
         {
           "app_id": "com.roblox.client",
           "name": "Roblox",
+          "rank": 10
+        },
+        {
+          "app_id": "com.HoYoverse.hkrpgoversea",
+          "name": "崩坏：星穹铁道",
+          "rank": 11
+        },
+        {
+          "app_id": "com.jumbo.yirufa",
+          "name": "包你發－王識賢推薦休閒娛樂城－老虎機、捕魚機、麻將、刮刮樂",
           "rank": 12
+        },
+        {
+          "app_id": "game.qualiarts.hololive.dreams.com",
+          "name": "hololive Dreams",
+          "rank": 13
         },
         {
           "app_id": "com.goodluck777.panther",
           "name": "金好運－老虎機、捕魚機、戰神賽特、吉宗、麻將、柏青哥娛樂首選",
-          "rank": 13
+          "rank": 14
         },
         {
           "app_id": "com.miHoYo.GenshinImpact",
           "name": "原神",
-          "rank": 14
-        },
-        {
-          "app_id": "com.godgame.mj.android",
-          "name": "麻将 神来也麻将－台湾16张、麻雀",
           "rank": 15
         }
       ]
@@ -2049,23 +2049,23 @@
           "rank": 3
         },
         {
-          "app_id": "com.nebula.mahjongtile",
-          "name": "麻雀ブラスト (Mahjong Blast)",
+          "app_id": "com.CircleGames.TidyRoom",
+          "name": "お部屋かたづけ！",
           "rank": 4
         },
         {
-          "app_id": "com.roblox.client",
-          "name": "Roblox (ロブロックス)",
+          "app_id": "com.nebula.mahjongtile",
+          "name": "麻雀ブラスト (Mahjong Blast)",
           "rank": 5
-        },
-        {
-          "app_id": "com.CircleGames.TidyRoom",
-          "name": "お部屋かたづけ！",
-          "rank": 6
         },
         {
           "app_id": "com.oakever.meowdoku",
           "name": "Meowdoku",
+          "rank": 6
+        },
+        {
+          "app_id": "com.roblox.client",
+          "name": "Roblox (ロブロックス)",
           "rank": 7
         },
         {
@@ -2074,13 +2074,13 @@
           "rank": 8
         },
         {
-          "app_id": "com.rescue.agent",
-          "name": "ヘリコプター・エスケープ",
+          "app_id": "com.block.juggle",
+          "name": "ブロックブラスト (Block Blast)",
           "rank": 9
         },
         {
-          "app_id": "com.block.juggle",
-          "name": "ブロックブラスト (Block Blast)",
+          "app_id": "com.rescue.agent",
+          "name": "ヘリコプター・エスケープ",
           "rank": 10
         },
         {
@@ -2089,23 +2089,23 @@
           "rank": 11
         },
         {
-          "app_id": "com.linecorp.LGTMTM",
-          "name": "LINE：ディズニー ツムツム",
+          "app_id": "com.pocket.sort.coin.puzzle.game",
+          "name": "ポケットソート (Pocket Sort)：コインパズル",
           "rank": 12
+        },
+        {
+          "app_id": "com.hybridparking.game",
+          "name": "Roadside Empire: Idle Tycoon",
+          "rank": 13
         },
         {
           "app_id": "com.Chodun.CatGunner",
           "name": "にゃんこ銃士：放置育成RPG",
-          "rank": 13
-        },
-        {
-          "app_id": "com.pocket.sort.coin.puzzle.game",
-          "name": "ポケットソート (Pocket Sort)：コインパズル",
           "rank": 14
         },
         {
-          "app_id": "sort.casual.color.cat.puzzle.match",
-          "name": "Cutie Sort: 猫 ソートパズル",
+          "app_id": "com.linecorp.LGTMTM",
+          "name": "LINE：ディズニー ツムツム",
           "rank": 15
         }
       ],
@@ -2121,18 +2121,18 @@
           "rank": 2
         },
         {
-          "app_id": "com.HoYoverse.hkrpgoversea",
-          "name": "崩壊：スターレイル",
+          "app_id": "jp.gungho.pad",
+          "name": "パズル＆ドラゴンズ",
           "rank": 3
         },
         {
-          "app_id": "com.miHoYo.GenshinImpact",
-          "name": "原神",
+          "app_id": "com.HoYoverse.hkrpgoversea",
+          "name": "崩壊：スターレイル",
           "rank": 4
         },
         {
-          "app_id": "jp.gungho.pad",
-          "name": "パズル＆ドラゴンズ",
+          "app_id": "game.qualiarts.hololive.dreams.jp",
+          "name": "ホロライブドリームス",
           "rank": 5
         },
         {
@@ -2141,18 +2141,18 @@
           "rank": 6
         },
         {
-          "app_id": "game.qualiarts.hololive.dreams.jp",
-          "name": "ホロライブドリームス",
+          "app_id": "com.miHoYo.GenshinImpact",
+          "name": "原神",
           "rank": 7
-        },
-        {
-          "app_id": "com.mergegames.gossipharbor",
-          "name": "ゴシップハーバー：マージ & ストーリー",
-          "rank": 8
         },
         {
           "app_id": "com.tencent.mhadv",
           "name": "モンスターハンターアウトランダーズ",
+          "rank": 8
+        },
+        {
+          "app_id": "com.mergegames.gossipharbor",
+          "name": "ゴシップハーバー：マージ & ストーリー",
           "rank": 9
         },
         {
@@ -2161,13 +2161,13 @@
           "rank": 10
         },
         {
-          "app_id": "com.kurogame.wutheringwaves.global",
-          "name": "鳴潮：永遠に灯る残り火",
+          "app_id": "com.bandainamcoent.idolmaster_gakuen",
+          "name": "学園アイドルマスター",
           "rank": 11
         },
         {
-          "app_id": "com.qookkagames.xczyw.gp.jp",
-          "name": "信長の野望 真戦",
+          "app_id": "com.kurogame.wutheringwaves.global",
+          "name": "鳴潮：永遠に灯る残り火",
           "rank": 12
         },
         {
@@ -2176,8 +2176,8 @@
           "rank": 13
         },
         {
-          "app_id": "com.bandainamcoent.idolmaster_gakuen",
-          "name": "学園アイドルマスター",
+          "app_id": "com.qookkagames.xczyw.gp.jp",
+          "name": "信長の野望 真戦",
           "rank": 14
         },
         {
@@ -2200,33 +2200,33 @@
           "rank": 2
         },
         {
-          "app_id": "com.xykr.az",
-          "name": "천마: 복수자들",
-          "rank": 3
-        },
-        {
           "app_id": "com.gamespark.topking.gp",
           "name": "탑 로드",
-          "rank": 4
+          "rank": 3
         },
         {
           "app_id": "com.oakever.meowdoku",
           "name": "Meowdoku: 두뇌 퍼즐 게임",
-          "rank": 5
+          "rank": 4
         },
         {
           "app_id": "com.CircleGames.TidyRoom",
           "name": "방 정리하기!",
-          "rank": 6
+          "rank": 5
         },
         {
           "app_id": "com.noriworks.gm",
           "name": "고스톱M : 데이터 필요없는 맞고 게임",
+          "rank": 6
+        },
+        {
+          "app_id": "com.xykr.az",
+          "name": "천마: 복수자들",
           "rank": 7
         },
         {
-          "app_id": "com.nebula.rotaterings",
-          "name": "로테이트 링스 (Rotate Rings)",
+          "app_id": "com.mocacorp.tile",
+          "name": "타일 킹 - 트리플 매치",
           "rank": 8
         },
         {
@@ -2235,18 +2235,18 @@
           "rank": 9
         },
         {
-          "app_id": "com.mocacorp.tile",
-          "name": "타일 킹 - 트리플 매치",
+          "app_id": "com.nebula.rotaterings",
+          "name": "로테이트 링스 (Rotate Rings)",
           "rank": 10
-        },
-        {
-          "app_id": "com.roblox.client",
-          "name": "로블록스 (Roblox)",
-          "rank": 11
         },
         {
           "app_id": "com.mocacorp.sudoku",
           "name": "스도쿠",
+          "rank": 11
+        },
+        {
+          "app_id": "com.roblox.client",
+          "name": "로블록스 (Roblox)",
           "rank": 12
         },
         {
@@ -2255,8 +2255,8 @@
           "rank": 13
         },
         {
-          "app_id": "com.goldflowgames.wuxiaggl",
-          "name": "무협의세계",
+          "app_id": "com.grandgames.magicsort",
+          "name": "매직 정렬!  (Magic Sort !)",
           "rank": 14
         },
         {
@@ -2292,13 +2292,13 @@
           "rank": 5
         },
         {
-          "app_id": "com.com2us.es.android.google.kr.normal",
-          "name": "제우스: 오만의 신",
+          "app_id": "com.run.tower.defense",
+          "name": "킹샷:Kingshot",
           "rank": 6
         },
         {
-          "app_id": "com.run.tower.defense",
-          "name": "킹샷:Kingshot",
+          "app_id": "com.com2us.es.android.google.kr.normal",
+          "name": "제우스: 오만의 신",
           "rank": 7
         },
         {
@@ -2312,13 +2312,13 @@
           "rank": 9
         },
         {
-          "app_id": "com.nexon.ma",
-          "name": "메이플 키우기",
+          "app_id": "com.ncsoft.lineagem19",
+          "name": "리니지M",
           "rank": 10
         },
         {
-          "app_id": "com.ncsoft.lineagem19",
-          "name": "리니지M",
+          "app_id": "com.nexon.ma",
+          "name": "메이플 키우기",
           "rank": 11
         },
         {
@@ -2361,28 +2361,28 @@
           "rank": 3
         },
         {
-          "app_id": "com.puffer.basedemolish",
-          "name": "Base Demolish",
+          "app_id": "io.voodoo.paper2",
+          "name": "Paper.io 2",
           "rank": 4
         },
         {
-          "app_id": "io.voodoo.paper2",
-          "name": "Paper.io 2",
+          "app_id": "com.puffer.basedemolish",
+          "name": "Base Demolish",
           "rank": 5
-        },
-        {
-          "app_id": "com.oculus.twilight",
-          "name": "Meta Horizon",
-          "rank": 6
         },
         {
           "app_id": "com.CircleGames.TidyRoom",
           "name": "Tidy Room!",
-          "rank": 7
+          "rank": 6
         },
         {
           "app_id": "com.oakever.sortparade",
           "name": "Sort Streak: Color Puzzle",
+          "rank": 7
+        },
+        {
+          "app_id": "com.oculus.twilight",
+          "name": "Meta Horizon",
           "rank": 8
         },
         {
@@ -2391,18 +2391,18 @@
           "rank": 9
         },
         {
-          "app_id": "com.chess",
-          "name": "Chess - Play and Learn Online",
-          "rank": 10
-        },
-        {
           "app_id": "com.youmusic.magictiles",
           "name": "Magic Tiles 3™ - Piano Game",
-          "rank": 11
+          "rank": 10
         },
         {
           "app_id": "com.blockblast.lite",
           "name": "Block Blast Lite",
+          "rank": 11
+        },
+        {
+          "app_id": "com.chess",
+          "name": "Chess - Play and Learn Online",
           "rank": 12
         },
         {
@@ -2458,13 +2458,13 @@
           "rank": 7
         },
         {
-          "app_id": "com.moonactive.coinmaster",
-          "name": "Coin Master",
+          "app_id": "com.gof.global",
+          "name": "Whiteout Survival",
           "rank": 8
         },
         {
-          "app_id": "com.gof.global",
-          "name": "Whiteout Survival",
+          "app_id": "com.moonactive.coinmaster",
+          "name": "Coin Master",
           "rank": 9
         },
         {
@@ -2493,8 +2493,8 @@
           "rank": 14
         },
         {
-          "app_id": "com.readygo.barrel.gp",
-          "name": "Last Z: Survival Shooter",
+          "app_id": "com.nianticlabs.pokemongo",
+          "name": "Pokémon GO",
           "rank": 15
         }
       ]
@@ -2522,18 +2522,18 @@
           "rank": 4
         },
         {
-          "app_id": "com.dts.freefireth",
-          "name": "Free Fire: Fim de Ano Frifas",
+          "app_id": "com.CircleGames.TidyRoom",
+          "name": "Tidy Room!",
           "rank": 5
         },
         {
-          "app_id": "com.CircleGames.TidyRoom",
-          "name": "Tidy Room!",
+          "app_id": "com.villagamesgroup.swb",
+          "name": "Street Wheelie Brasil : Online",
           "rank": 6
         },
         {
-          "app_id": "com.nebula.rotaterings",
-          "name": "Rotate Rings",
+          "app_id": "com.dts.freefireth",
+          "name": "Free Fire: Fim de Ano Frifas",
           "rank": 7
         },
         {
@@ -2542,28 +2542,28 @@
           "rank": 8
         },
         {
-          "app_id": "com.villagamesgroup.swb",
-          "name": "Street Wheelie Brasil : Online",
+          "app_id": "com.tiny.ride.game",
+          "name": "Tiny Ride",
           "rank": 9
+        },
+        {
+          "app_id": "com.nebula.rotaterings",
+          "name": "Rotate Rings",
+          "rank": 10
         },
         {
           "app_id": "com.block.juggle",
           "name": "Block Blast!",
-          "rank": 10
-        },
-        {
-          "app_id": "com.tiny.ride.game",
-          "name": "Tiny Ride",
           "rank": 11
-        },
-        {
-          "app_id": "com.youmusic.magictiles",
-          "name": "Magic Tiles 3™ - Jogo de piano",
-          "rank": 12
         },
         {
           "app_id": "com.oakever.sortparade",
           "name": "Sort Streak: Puzzle de Cores",
+          "rank": 12
+        },
+        {
+          "app_id": "com.youmusic.magictiles",
+          "name": "Magic Tiles 3™ - Jogo de piano",
           "rank": 13
         },
         {
@@ -2589,13 +2589,13 @@
           "rank": 2
         },
         {
-          "app_id": "com.moonactive.coinmaster",
-          "name": "Coin Master",
+          "app_id": "jp.konami.pesam",
+          "name": "eFootball™",
           "rank": 3
         },
         {
-          "app_id": "jp.konami.pesam",
-          "name": "eFootball™",
+          "app_id": "com.moonactive.coinmaster",
+          "name": "Coin Master",
           "rank": 4
         },
         {
@@ -2609,8 +2609,8 @@
           "rank": 6
         },
         {
-          "app_id": "com.dreamgames.royalmatch",
-          "name": "Royal Match",
+          "app_id": "com.supercell.brawlstars",
+          "name": "Brawl Stars",
           "rank": 7
         },
         {
@@ -2619,13 +2619,13 @@
           "rank": 8
         },
         {
-          "app_id": "com.supercell.brawlstars",
-          "name": "Brawl Stars",
+          "app_id": "com.dreamgames.royalmatch",
+          "name": "Royal Match",
           "rank": 9
         },
         {
-          "app_id": "com.playrix.gardenscapes",
-          "name": "Gardenscapes",
+          "app_id": "com.ea.gp.fifamobile",
+          "name": "EA SPORTS FC Futebol Mobile 27",
           "rank": 10
         },
         {
@@ -2634,8 +2634,8 @@
           "rank": 11
         },
         {
-          "app_id": "com.ea.gp.fifamobile",
-          "name": "EA SPORTS FC Futebol Mobile 27",
+          "app_id": "com.playrix.gardenscapes",
+          "name": "Gardenscapes",
           "rank": 12
         },
         {
@@ -2649,8 +2649,8 @@
           "rank": 14
         },
         {
-          "app_id": "com.riotgames.league.wildrift",
-          "name": "League of Legends: Wild Rift",
+          "app_id": "com.firsttouchgames.dls7",
+          "name": "Dream League Soccer 2027",
           "rank": 15
         }
       ]
@@ -2663,8 +2663,8 @@
           "rank": 1
         },
         {
-          "app_id": "com.puffer.basedemolish",
-          "name": "Base Demolish",
+          "app_id": "io.voodoo.paper2",
+          "name": "Paper.io 2",
           "rank": 2
         },
         {
@@ -2673,8 +2673,8 @@
           "rank": 3
         },
         {
-          "app_id": "io.voodoo.paper2",
-          "name": "Paper.io 2",
+          "app_id": "com.puffer.basedemolish",
+          "name": "Base Demolish",
           "rank": 4
         },
         {
@@ -2683,28 +2683,28 @@
           "rank": 5
         },
         {
-          "app_id": "com.oculus.twilight",
-          "name": "Meta Horizon",
+          "app_id": "com.oakever.meowdoku",
+          "name": "Meowdoku: Brain Puzzle Games",
           "rank": 6
         },
         {
-          "app_id": "com.oakever.meowdoku",
-          "name": "Meowdoku: Brain Puzzle Games",
+          "app_id": "com.oculus.twilight",
+          "name": "Meta Horizon",
           "rank": 7
-        },
-        {
-          "app_id": "com.fungames.blockcraft",
-          "name": "Block Craft 3D：Building Game",
-          "rank": 8
-        },
-        {
-          "app_id": "com.qplay.outsmarted",
-          "name": "Outsmarted!",
-          "rank": 9
         },
         {
           "app_id": "com.CircleGames.TidyRoom",
           "name": "Tidy Room!",
+          "rank": 8
+        },
+        {
+          "app_id": "com.fungames.blockcraft",
+          "name": "Block Craft 3D：Building Game",
+          "rank": 9
+        },
+        {
+          "app_id": "com.qplay.outsmarted",
+          "name": "Outsmarted!",
           "rank": 10
         },
         {
@@ -2750,13 +2750,13 @@
           "rank": 3
         },
         {
-          "app_id": "com.scopely.monopolygo",
-          "name": "MONOPOLY GO!",
+          "app_id": "com.mergegames.gossipharbor",
+          "name": "Gossip Harbor®: Merge & Story",
           "rank": 4
         },
         {
-          "app_id": "com.mergegames.gossipharbor",
-          "name": "Gossip Harbor®: Merge & Story",
+          "app_id": "com.scopely.monopolygo",
+          "name": "MONOPOLY GO!",
           "rank": 5
         },
         {
@@ -2790,18 +2790,18 @@
           "rank": 11
         },
         {
+          "app_id": "com.superplaystudios.dicedreams",
+          "name": "Dice Dreams™️",
+          "rank": 12
+        },
+        {
           "app_id": "com.phs.global",
           "name": "Last Asylum: Plague",
-          "rank": 12
+          "rank": 13
         },
         {
           "app_id": "com.playrix.gardenscapes",
           "name": "Gardenscapes",
-          "rank": 13
-        },
-        {
-          "app_id": "com.superplaystudios.dicedreams",
-          "name": "Dice Dreams™️",
           "rank": 14
         },
         {
@@ -2824,13 +2824,13 @@
           "rank": 2
         },
         {
-          "app_id": "com.puffer.basedemolish",
-          "name": "Base Demolish",
+          "app_id": "com.roblox.client",
+          "name": "Roblox",
           "rank": 3
         },
         {
-          "app_id": "com.roblox.client",
-          "name": "Roblox",
+          "app_id": "com.puffer.basedemolish",
+          "name": "Base Demolish",
           "rank": 4
         },
         {
@@ -2864,28 +2864,28 @@
           "rank": 10
         },
         {
-          "app_id": "com.fc.goods.sort.matching.puzzle.triplemaster",
-          "name": "物品分类：连连看3消除游戏",
-          "rank": 11
-        },
-        {
-          "app_id": "com.rescue.agent",
-          "name": "Helicopter Escape 3D",
-          "rank": 12
-        },
-        {
           "app_id": "com.slg.policewar",
           "name": "Police Chief",
-          "rank": 13
+          "rank": 11
         },
         {
           "app_id": "com.ecffri.arrows",
           "name": "Arrows – Puzzle Escape",
+          "rank": 12
+        },
+        {
+          "app_id": "com.fc.goods.sort.matching.puzzle.triplemaster",
+          "name": "物品分类：连连看3消除游戏",
+          "rank": 13
+        },
+        {
+          "app_id": "com.oakever.meowdoku",
+          "name": "Meowdoku: 脑力解谜游戏",
           "rank": 14
         },
         {
-          "app_id": "com.lasertag.lightwars",
-          "name": "Light Wars AR: Laser Tag Party",
+          "app_id": "com.hexa.sort.color.blast.puzzle",
+          "name": "Hexa Blast: Color Sort Puzzle",
           "rank": 15
         }
       ],
@@ -2946,23 +2946,23 @@
           "rank": 11
         },
         {
-          "app_id": "com.miHoYo.GenshinImpact",
-          "name": "原神",
-          "rank": 12
-        },
-        {
-          "app_id": "com.hg.kingdom2.gl",
-          "name": "王國W：血盟之誓",
-          "rank": 13
-        },
-        {
           "app_id": "com.kurogame.wutheringwaves.global",
           "name": "鸣潮：永明的烬焰",
-          "rank": 14
+          "rank": 12
         },
         {
           "app_id": "com.gamespark.topking.gp",
           "name": "最强领主",
+          "rank": 13
+        },
+        {
+          "app_id": "com.miHoYo.GenshinImpact",
+          "name": "原神",
+          "rank": 14
+        },
+        {
+          "app_id": "com.qookkagames.xczyw.gp.hk",
+          "name": "信長之野望 真戰（港澳版）",
           "rank": 15
         }
       ]
@@ -2995,13 +2995,13 @@
           "rank": 5
         },
         {
-          "app_id": "com.gameberry.sherubhai.simulator",
-          "name": "Sheru Bhai Simulator Game 3D",
+          "app_id": "com.ludo.king",
+          "name": "Ludo King®",
           "rank": 6
         },
         {
-          "app_id": "com.ludo.king",
-          "name": "Ludo King®",
+          "app_id": "com.gameberry.sherubhai.simulator",
+          "name": "Sheru Bhai Simulator Game 3D",
           "rank": 7
         },
         {
@@ -3015,18 +3015,18 @@
           "rank": 9
         },
         {
-          "app_id": "com.frd.offroad.bus.hill.drive.sim",
-          "name": "Sapua Bhai Game Life Sim",
+          "app_id": "com.sniper.shoot.hide.game",
+          "name": "Shoot & Hide",
           "rank": 10
         },
         {
-          "app_id": "com.sniper.shoot.hide.game",
-          "name": "Shoot & Hide",
+          "app_id": "com.roblox.client",
+          "name": "Roblox",
           "rank": 11
         },
         {
-          "app_id": "com.lasertag.lightwars",
-          "name": "Light Wars AR: Laser Tag Party",
+          "app_id": "com.frd.offroad.bus.hill.drive.sim",
+          "name": "Sapua Bhai Game Life Sim",
           "rank": 12
         },
         {
@@ -3035,13 +3035,13 @@
           "rank": 13
         },
         {
-          "app_id": "com.zg.bus.sim.driving.game",
-          "name": "Aloo Bhai Royal Life Game 3D",
+          "app_id": "com.easybrain.arrow.puzzle.game",
+          "name": "Arrow Puzzle: Tap Puzzle Games",
           "rank": 14
         },
         {
-          "app_id": "com.dss.real.cardriving.car.game",
-          "name": "Joshi Ji Life Aura Simulator",
+          "app_id": "com.zg.bus.sim.driving.game",
+          "name": "Aloo Bhai Royal Life Game 3D",
           "rank": 15
         }
       ],
@@ -3067,13 +3067,13 @@
           "rank": 4
         },
         {
-          "app_id": "com.moonactive.coinmaster",
-          "name": "Coin Master",
+          "app_id": "com.king.candycrushsaga",
+          "name": "Candy Crush Saga",
           "rank": 5
         },
         {
-          "app_id": "com.king.candycrushsaga",
-          "name": "Candy Crush Saga",
+          "app_id": "com.moonactive.coinmaster",
+          "name": "Coin Master",
           "rank": 6
         },
         {
